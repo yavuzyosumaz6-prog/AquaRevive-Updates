@@ -1,6 +1,31 @@
 {
   "version": "4.2",
-  "build": 3601,
-  "changelog": "İlk test güncellemesi",
-  "download_url": "https://github.com/yavuzyosumaz6-prog/AquaRevive-Updates/releases/download/v3.6.1/update.tar.gz"
+  "build": 4200,
+  "changelog": "AquaRevive 4.2",
+  "min_version": "3.6.0",
+  "download_url": "https://github.com/yavuzyosumaz6-prog/AquaRevive-Updates/releases/download/4.2/main.zip",
+  "sha256": "ebbd96db939bbeda2b9ede360587223d7e459d56961a61cdea19ca1551a26ba5",
+  "signature_url": ""
+}
+{
+  "repo": {
+    "owner": "yavuzyosumaz6-prog",
+    "name": "AquaRevive-Updates",
+    "branch": "main",
+    "version_url": "https://raw.githubusercontent.com/yavuzyosumaz6-prog/AquaRevive-Updates/main/version.json"
+  },
+  "policy": {
+    "require_sha256": true,
+    "require_gpg_signature": false,
+    "trusted_gpg_keyring": "/etc/aquarevive-updates/trusted.gpg",
+    "manage_plymouth_theme": true,
+    "allow_reboot_request": true
+  },
+  "paths": {
+    "state_dir": "/var/lib/aquarevive-updates",
+    "staging_dir": "/var/lib/aquarevive-updates/staging",
+    "log_dir": "/var/lib/aquarevive-updates/logs",
+    "installed_version_file": "/var/lib/aquarevive-updates/installed-version",
+    "state_file": "/var/lib/aquarevive-updates/state.json"
+  }
 }
