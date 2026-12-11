@@ -1,13 +1,4 @@
 {
-  "version": "4.2",
-  "build": 4200,
-  "changelog": "AquaRevive 4.2",
-  "min_version": "3.6.0",
-  "download_url": "https://github.com/yavuzyosumaz6-prog/AquaRevive-Updates/releases/download/4.2/main.zip",
-  "sha256": "ebbd96db939bbeda2b9ede360587223d7e459d56961a61cdea19ca1551a26ba5",
-  "signature_url": ""
-}
-{
   "repo": {
     "owner": "yavuzyosumaz6-prog",
     "name": "AquaRevive-Updates",
