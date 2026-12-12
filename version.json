@@ -1,9 +1,9 @@
 {
-  "version": "4.2",
-  "build": 4200,
-  "changelog": "AquaRevive 4.2 – Midori 11.9.1",
-  "min_version": "3.6.0",
-  "download_url": "https://github.com/yavuzyosumaz6-prog/AquaRevive-Updates/releases/download/4.2/update.tar.gz",
-  "sha256": "23004a2a640b4f088db2cab758da28e009e4f6cebfa23e61fdcf3d5a7f89b0f4",
-  "signature_url": ""
-}
+      "version": "4.2",
+      "build": 4200,
+      "changelog": "AquaRevive 4.2 – Midori 11.9.1",
+      "min_version": "3.6.0",
+      "download_url": "https://github.com/yavuzyosumaz6-prog/AquaRevive-Updates/releases/download/4.2/update.tar.gz",
+      "sha256": "23004a2a640b4f088db2cab758da28e009e4f6cebfa23e61fdcf3d5a7f89b0f4",
+      "signature_url": "https://github.com/yavuzyosumaz6-prog/AquaRevive-Updates/releases/download/4.2/update.tar.gz.asc"
+    }
