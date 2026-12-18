@@ -1,7 +1,5 @@
 {
   "version": "4.1 pre-alpha rc1",
-  "codename": "Dolphin",
-  "website": "https://aquarevive.com.tr",
-  "changelog_tr": "AquaRevive 4.1 Dolphin (pre-alpha rc1): aquarevive-welcome 4.3-1 paketi güncellendi, kilitli /etc/os-release sürüm kaydı geçici kilitleme/geri kilitleme ile 4.1 pre-alpha rc1 olarak yenilendi ve güncelleme akışı sadeleştirildi.",
-  "changelog_en": "AquaRevive 4.1 Dolphin (pre-alpha rc1): updated aquarevive-welcome to 4.3-1, refreshed the immutable /etc/os-release version entry to 4.1 pre-alpha rc1 with lock/relock handling, and streamlined the update flow."
+  "download_url": "https://github.com/yavuzyosumaz6-prog/AquaRevive-Updates/raw/main/main.zip",
+  "changelog_tr": "AquaRevive 4.1 pre-alpha rc1 güncellemesi."
 }
