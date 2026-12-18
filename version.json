@@ -1,5 +1,7 @@
 {
   "version": "4.1 pre-alpha rc1",
+  "codename": "dolphin",
+  "channel": "rc",
   "download_url": "https://github.com/yavuzyosumaz6-prog/AquaRevive-Updates/raw/main/main.zip",
-  "changelog_tr": "AquaRevive 4.1 pre-alpha rc1 güncellemesi."
+  "changelog_tr": "AquaRevive 4.1 pre-alpha rc1: zram (lz4) ve swap ayarları, /etc/os-release sürüm güncellemesi ve reboot.sh akışı."
 }
