@@ -1,8 +1,7 @@
 {
-  "version": "4.2",
-  "build": 4200,
-  "changelog": "AquaRevive 4.2 – Midori 11.9.1",
-  "min_version": "3.6.0",
-  "download_url": "https://github.com/yavuzyosumaz6-prog/AquaRevive-Updates/releases/download/4.2/update.tar.gz",
-  "sha256": "23004a2a640b4f088db2cab758da28e009e4f6cebfa23e61fdcf3d5a7f89b0f4"
+  "version": "4.1 pre-alpha rc1",
+  "codename": "Dolphin",
+  "website": "https://aquarevive.com.tr",
+  "changelog_tr": "AquaRevive 4.1 Dolphin (pre-alpha rc1): aquarevive-welcome 4.3-1 paketi güncellendi, kilitli /etc/os-release sürüm kaydı geçici kilitleme/geri kilitleme ile 4.1 pre-alpha rc1 olarak yenilendi ve güncelleme akışı sadeleştirildi.",
+  "changelog_en": "AquaRevive 4.1 Dolphin (pre-alpha rc1): updated aquarevive-welcome to 4.3-1, refreshed the immutable /etc/os-release version entry to 4.1 pre-alpha rc1 with lock/relock handling, and streamlined the update flow."
 }
